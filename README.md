@@ -16,7 +16,7 @@ sessions without opening a terminal.
 
 ## Requirements
 
-- GNOME Shell 50 (see `shell-version` in `metadata.json`)
+- GNOME Shell 50 and 51 (see `shell-version` in `metadata.json`)
 - The `openvpn3` CLI available in the shell's `PATH`, with at least one
   configuration imported (`openvpn3 config-import`)
 

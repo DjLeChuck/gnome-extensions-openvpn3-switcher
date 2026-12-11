@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-11
+
 ### Fixed
 
 - Declare compatibility with GNOME Shell 51.
@@ -36,7 +38,9 @@ First public release.
 - French translation.
 - Nix flake (package and overlay), `Makefile` for manual installs, and CI.
 
-[Unreleased]: https://github.com/DjLeChuck/gnome-extensions-openvpn3-switcher/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/DjLeChuck/gnome-extensions-openvpn3-switcher/compare/v1.1.1...HEAD
+
+[1.1.1]: https://github.com/DjLeChuck/gnome-extensions-openvpn3-switcher/compare/v1.1.0...v1.1.1
 
 [1.1.0]: https://github.com/DjLeChuck/gnome-extensions-openvpn3-switcher/compare/v1.0.0...v1.1.0
 
